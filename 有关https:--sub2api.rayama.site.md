@@ -9,3 +9,9 @@ Welcome to the my_sub2api wiki!
 
 ## 文档推荐：
 - [Codex配置](https://github.com/yama-lei/my_sub2api/wiki/Codex%E6%9C%80%E4%BD%B3%E9%85%8D%E7%BD%AE)
+
+
+## 信任与安全
+本站不对外开放，只对信任的朋友做拼车邀请； 站点没有盈利的目的，服务器等使用现有基础设施，不会带来额外开销。
+
+你的数据不会被保留，同时我们也不会对你的请求做任何的检查，正如前面提到的，一切都建立在**互相信任**之上。
